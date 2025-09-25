@@ -1,0 +1,71 @@
+@import '../abstracts';
+
+.error-boundary {
+  min-height: 100vh;
+  @include flex-center;
+  background-color: $color-bg-tertiary;
+  padding: $spacing-2xl;
+
+  &__content {
+    background: $color-bg-primary;
+    padding: $spacing-3xl;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-md;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+  }
+
+  &__title {
+    color: $color-danger;
+    margin-bottom: $spacing-lg;
+    font-size: $font-size-2xl;
+  }
+
+  &__message {
+    color: $color-text-muted;
+    margin-bottom: $spacing-2xl;
+    font-size: $font-size-lg;
+  }
+
+  &__details {
+    text-align: left;
+    margin: $spacing-xl 0;
+    background: $color-bg-tertiary;
+    padding: $spacing-lg;
+    border-radius: $border-radius-sm;
+    border: 1px solid $color-border-primary;
+
+    summary {
+      cursor: pointer;
+      font-weight: $font-weight-semibold;
+      color: $color-text-secondary;
+      margin-bottom: $spacing-sm;
+    }
+
+    pre {
+      background: $color-text-primary;
+      color: $color-border-primary;
+      padding: $spacing-lg;
+      border-radius: $border-radius-sm;
+      overflow-x: auto;
+      font-size: $font-size-xs;
+      margin: $spacing-sm 0;
+    }
+  }
+
+  &__button {
+    @include button-danger;
+    padding: $spacing-md $spacing-xl;
+  }
+}
+
+.retry-button {
+  @include button-primary;
+  padding: $spacing-sm $spacing-lg;
+  
+  &:disabled {
+    background-color: $color-text-disabled;
+    cursor: not-allowed;
+  }
+}

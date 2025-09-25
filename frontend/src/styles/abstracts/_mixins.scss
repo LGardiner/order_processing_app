@@ -1,0 +1,145 @@
+// Responsive breakpoints
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == sm {
+    @media (max-width: #{$breakpoint-sm - 1px}) {
+      @content;
+    }
+  }
+  @if $breakpoint == md {
+    @media (max-width: #{$breakpoint-md - 1px}) {
+      @content;
+    }
+  }
+  @if $breakpoint == lg {
+    @media (max-width: #{$breakpoint-lg - 1px}) {
+      @content;
+    }
+  }
+}
+
+// Flexbox mixins
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+// Button mixins
+@mixin button-base {
+  border: none;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  cursor: pointer;
+  transition: background-color $transition-fast;
+  
+  &:disabled {
+    background-color: $color-text-disabled;
+    cursor: not-allowed;
+  }
+}
+
+@mixin button-primary {
+  @include button-base;
+  background-color: $color-primary;
+  color: $color-bg-primary;
+  
+  &:hover:not(:disabled) {
+    background-color: $color-primary-hover;
+  }
+}
+
+@mixin button-danger {
+  @include button-base;
+  background-color: $color-danger;
+  color: $color-bg-primary;
+  
+  &:hover:not(:disabled) {
+    background-color: $color-danger-hover;
+  }
+}
+
+// Form mixins
+@mixin form-input {
+  padding: $spacing-md;
+  border: 1px solid $color-border-primary;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-base;
+  transition: border-color $transition-fast, box-shadow $transition-fast;
+	background-color: $color-bg-primary;
+	color:$color-text-primary;
+  
+  &:focus {
+    outline: none;
+    border-color: $color-border-focus;
+    box-shadow: $shadow-focus;
+  }
+  
+  &--error {
+    border-color: $color-danger;
+    
+    &:focus {
+      box-shadow: $shadow-focus-danger;
+    }
+  }
+  
+  &:disabled {
+    background-color: $color-bg-tertiary;
+    color: $color-text-disabled;
+    cursor: not-allowed;
+  }
+}
+
+// Card mixins
+@mixin card {
+  background: $color-bg-secondary;
+  padding: $spacing-xl;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-sm;
+}
+
+@mixin card-hover {
+  transition: box-shadow $transition-fast, border-color $transition-fast;
+  
+  &:hover {
+    box-shadow: $shadow-md;
+    border-color: $color-border-secondary;
+  }
+}
+
+// Status mixins
+@mixin status-badge {
+  @include flex-center;
+  gap: $spacing-sm;
+  padding: $spacing-xs $spacing-md;
+  border-radius: $border-radius-xl;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+}
+
+// Loading animation
+@mixin loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid $color-border-primary;
+  border-top: 4px solid $color-primary;
+  border-radius: $border-radius-full;
+  animation: spin 1s linear infinite;
+  margin: 0 auto $spacing-lg;
+}
+
+// Progress bar animation
+@mixin progress-animation {
+  animation: progress 2s ease-in-out infinite;
+}

@@ -1,0 +1,36 @@
+@import '../abstracts';
+
+.connection-status {
+  @include flex-center;
+  gap: $spacing-sm;
+  padding: $spacing-sm $spacing-lg;
+  border-radius: $border-radius-sm;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+	box-shadow: $shadow-sm;
+
+  &--connected {
+    background-color: $color-bg-success;
+    color: $color-success;
+  }
+
+  &--disconnected {
+    background-color: $color-bg-danger;
+    color: #742a2a;
+  }
+
+  &__indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: $border-radius-full;
+
+    &--connected {
+      background-color: $color-success;
+    }
+
+    &--disconnected {
+      background-color: $color-danger;
+      animation: pulse 1.5s infinite;
+    }
+  }
+}

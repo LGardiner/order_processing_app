@@ -1,0 +1,90 @@
+// Colors
+$color-primary: #3182ce;
+$color-primary-hover: #2c5aa0;
+$color-danger: #e53e3e;
+$color-danger-hover: #c53030;
+$color-success: #38a169;
+$color-warning: #744210;
+
+// Text Colors
+$color-text-primary: #1a202c;
+$color-text-secondary: #2d3748;
+$color-text-muted: #4a5568;
+$color-text-light: #718096;
+$color-text-disabled: #a0aec0;
+
+// Background Colors
+$color-bg-primary: #ffffff;
+$color-bg-secondary: #f8fafc;
+$color-bg-tertiary: #f7fafc;
+$color-bg-color:rgba(250, 248, 245, 1);
+$color-bg-success: #c6f6d5;
+$color-bg-danger: #fed7d7;
+$color-bg-warning: #fef5e7;
+$color-bg-info: #ebf8ff;
+$color-bg-greyscale:linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);
+
+
+// Border Colors
+$color-border-primary: #e2e8f0;
+$color-border-secondary: #cbd5e0;
+$color-border-focus: #3182ce;
+
+// Spacing
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 0.75rem;
+$spacing-lg: 1rem;
+$spacing-xl: 1.5rem;
+$spacing-2xl: 2rem;
+$spacing-3xl: 3rem;
+$spacing-4xl: 4rem;
+
+// Font Sizes
+$font-size-xs: 0.7rem;
+$font-size-sm: 0.85rem;
+$font-size-base: 1rem;
+$font-size-lg: 1.1rem;
+$font-size-xl: 1.25rem;
+$font-size-2xl: 1.5rem;
+$font-size-3xl: 2rem;
+$font-size-4xl: 3rem;
+
+// Font Weights
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: bold;
+
+// Font Families
+$font-family-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-family-system: system-ui, Avenir, Helvetica, Arial, sans-serif;
+$font-family-mono: 'Courier New', monospace;
+
+// Border Radius
+$border-radius-sm: 4px;
+$border-radius-md: 6px;
+$border-radius-lg: 8px;
+$border-radius-xl: 12px;
+$border-radius-full: 50%;
+
+// Shadows
+$shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+$shadow-focus: 0 0 0 3px rgba(49, 130, 206, 0.1);
+$shadow-focus-danger: 0 0 0 3px rgba(229, 62, 62, 0.1);
+
+// Transitions
+$transition-fast: 0.2s;
+$transition-medium: 0.25s;
+
+// Breakpoints
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+// Z-index
+$z-index-dropdown: 1000;
+$z-index-modal: 1050;
+$z-index-tooltip: 1100;

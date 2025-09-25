@@ -1,0 +1,14 @@
+@import '../abstracts';
+
+.section {
+  @include card;
+
+  &__header {
+    margin-top: 0;
+    color: $color-text-secondary;
+    font-size: $font-size-xl;
+    margin-bottom: $spacing-lg;
+  }
+
+  // Form and orders section modifiers can be added here as needed
+}

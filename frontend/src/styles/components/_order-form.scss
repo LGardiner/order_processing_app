@@ -1,0 +1,82 @@
+@import '../abstracts';
+
+.order-form {
+  @include flex-column;
+  gap: $spacing-xl;
+
+  &__group {
+    @include flex-column;
+    gap: $spacing-xs;
+  }
+
+  &__label {
+    font-weight: $font-weight-semibold;
+    color: $color-text-secondary;
+    font-size: $font-size-sm;
+  }
+
+  &__input,
+  &__select {
+    @include form-input;
+
+    &--error {
+      @extend .order-form__input;
+      border-color: $color-danger;
+
+      &:focus {
+        box-shadow: $shadow-focus-danger;
+      }
+    }
+  }
+
+  &__hint {
+    color: $color-text-light;
+    font-size: $font-size-xs;
+		transition: 0.25s ease-in-out;
+
+		&--offset-hint {
+				transform: translateY(12px);
+		}
+  }
+
+  &__error {
+    color: $color-danger;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+		position: absolute;
+		transform: translateY(70px);
+		font-size: $font-size-xs;
+  }
+
+
+  &__submit {
+    @include button-primary;
+    padding: $spacing-md $spacing-xl;
+    margin-top: $spacing-sm;
+  }
+
+  &__message {
+    padding: $spacing-md;
+    border-radius: $border-radius-sm;
+    font-weight: $font-weight-medium;
+
+    &--success {
+      background-color: $color-bg-success;
+      color: #22543d;
+      border-left: 4px solid $color-success;
+    }
+
+    &--error {
+      background-color: $color-bg-danger;
+      color: #742a2a;
+      border-left: 4px solid $color-danger;
+    }
+  }
+
+  &__disabled-message {
+    color: $color-text-light;
+    font-style: italic;
+    text-align: center;
+    margin-top: $spacing-sm;
+  }
+}

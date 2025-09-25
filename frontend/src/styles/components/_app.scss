@@ -1,0 +1,47 @@
+@import '../abstracts';
+
+.app {
+  max-width: $breakpoint-xl;
+  margin: 0 auto;
+  padding: $spacing-2xl;
+  font-family: $font-family-primary;
+	margin-top: $spacing-4xl;
+	background:$color-bg-greyscale;
+	border-radius: $border-radius-xl;
+	box-shadow: $shadow-md;
+
+  &__header {
+    @include flex-between;
+    margin-bottom: $spacing-2xl;
+    padding-bottom: $spacing-lg;
+    border-bottom: 2px solid $color-border-primary;
+
+    h1 {
+      color: $color-text-primary;
+      margin: 0;
+      font-size: $font-size-3xl;
+    }
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: $spacing-3xl;
+    margin-top: $spacing-2xl;
+  }
+
+  @include respond-to(md) {
+    padding: $spacing-lg;
+    
+    &__content {
+      grid-template-columns: 1fr;
+      gap: $spacing-xl;
+    }
+    
+    &__header {
+      flex-direction: column;
+      gap: $spacing-lg;
+      align-items: flex-start;
+    }
+	}
+}
